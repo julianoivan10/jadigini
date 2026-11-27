@@ -1,0 +1,23 @@
+:root {
+  --paper: #f3ebdd;
+  --ink: #1f2233;
+  --orange: #ff6a2b;
+  --muted: #5a5d73;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.65 "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 80px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+header img { width: 220px; max-width: 70%; height: auto; }
+nav a { color: var(--ink); margin-right: 18px; font-weight: 700; }
+h1 { font-size: 34px; line-height: 1.15; margin: 8px 0 4px; }
+h2 { font-size: 21px; margin-top: 30px; }
+.muted { color: var(--muted); }
+.card { background: #fffcf5; border: 3px solid var(--ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--orange); padding: 20px 22px; margin: 22px 0; }
+a { color: var(--ink); }
+footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
